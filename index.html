@@ -383,7 +383,10 @@
       <li>Demonstrate all four OOP pillars through deliberate class design</li>
     </ul>
   </section>
-
+<!--Spring Boot 3+ instead of Scanner/console I/O
+Maven for dependency management
+HTML/CSS/JS for frontend
+Spring MVC / REST controllers for routing>
   <!-- Tech Stack -->
   <section>
     <p class="section-label">02 — Tech Stack</p>
@@ -406,13 +409,21 @@
         <div class="tech-role">LocalDateTime for show scheduling and booking timestamps</div>
       </div>
       <div class="tech-card">
-        <div class="tech-name">Scanner (Console I/O)</div>
-        <div class="tech-role">User interaction via a menu-driven command-line interface</div>
+        <div class="tech-name">Springboot</div>
+        <div class="tech-role">to access https and perform post/request/fetch</div>
       </div>
       <div class="tech-card">
-        <div class="tech-name">JDK javac / java</div>
-        <div class="tech-role">Standard JDK toolchain for compilation and execution — no build tool required</div>
+        <div class="tech-name">Maven</div>
+        <div class="tech-role">dependency management and build tool</div>
       </div>
+      <div class ="tech-card">
+       <div class = "tech-name">HTML/CSS/JS</div>
+       <div class="tech-role">frontend</div> 
+     </div>
+     <div class ="tech-card">
+       <div class = "tech-name">Spring MVC / REST</div>
+       <div class="tech-role">controllers for routing</div> 
+     </div>
     </div>
   </section>
 
@@ -481,7 +492,6 @@
       <div class="scope-box out">
         <h3>✗ Out of scope</h3>
         <ul class="scope-list">
-          <li><span class="dot">✗</span>Graphical or web-based UI</li>
           <li><span class="dot">✗</span>Real payment gateway integration</li>
           <li><span class="dot">✗</span>Database (SQL/NoSQL) — flat files only</li>
           <li><span class="dot">✗</span>Multi-theatre or multi-city support</li>
@@ -502,14 +512,6 @@
       <div class="future-card">
         <div class="future-title">Database persistence</div>
         <p class="future-desc">Replace flat files with JDBC + SQLite or MySQL for relational data integrity and concurrent access.</p>
-      </div>
-      <div class="future-card">
-        <div class="future-title">JavaFX GUI</div>
-        <p class="future-desc">Add a graphical seat-map interface and booking flow using JavaFX, keeping business logic unchanged.</p>
-      </div>
-      <div class="future-card">
-        <div class="future-title">REST API layer</div>
-        <p class="future-desc">Expose booking operations over HTTP using Spring Boot, enabling web or mobile front-ends.</p>
       </div>
       <div class="future-card">
         <div class="future-title">Multi-theatre support</div>
