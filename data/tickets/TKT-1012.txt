@@ -1,0 +1,20 @@
+
++-------------------------------------------------------------+
+                  CINEMAX TICKET RECEIPT                       
++-------------------------------------------------------------+
+ Ticket ID    : TKT-1012               Status    : ACTIVE
+ Booking Ref  : BKG-1012               Issued At : 2026-09-11 14:48:47
+---------------------------------------------------------------
+ Movie Title  : The Dark Knight
+ Cinema Venue : PVR INOX Director's Cut
+ Screen       : Audi 1 (IMAX)          Show Time : 06:15 PM
+ Guest Name   : Charlie
+ Seats Booked : B3 (1 seat(s))
+ Total Amount : Rs. 480.00
+---------------------------------------------------------------
+ Gate Entry   : Present this booking reference at entry gate. 
+ Code         : CX-TKT-1012-9921
++-------------------------------------------------------------+
+
+Payment Reference: UPI-REF-8327549
+Payment Mode: UPI (charlie@upi)

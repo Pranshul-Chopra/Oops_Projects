@@ -1,0 +1,1 @@
+to run ->java -cp bin com.movieticket.Main

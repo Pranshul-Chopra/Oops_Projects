@@ -1,0 +1,20 @@
+
++-------------------------------------------------------------+
+                  CINEMAX TICKET RECEIPT                       
++-------------------------------------------------------------+
+ Ticket ID    : TKT-1010               Status    : ACTIVE
+ Booking Ref  : BKG-1010               Issued At : 2026-09-11 14:43:58
+---------------------------------------------------------------
+ Movie Title  : Interstellar
+ Cinema Venue : PVR INOX Director's Cut
+ Screen       : Audi 2 (Atmos)         Show Time : 02:30 PM
+ Guest Name   : Grace
+ Seats Booked : C1, C2 (2 seat(s))
+ Total Amount : Rs. 560.00
+---------------------------------------------------------------
+ Gate Entry   : Present this booking reference at entry gate. 
+ Code         : CX-TKT-1010-9923
++-------------------------------------------------------------+
+
+Payment Reference: UPI-REF-8038429
+Payment Mode: UPI (grace@upi)

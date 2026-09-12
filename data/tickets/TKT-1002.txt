@@ -1,0 +1,20 @@
+
+=================================================================
+                  CINEMAX ENTERTAINMENT TICKET                   
+=================================================================
+ Ticket ID    : TKT-1002             Status     : [ACTIVE]
+ Booking Ref  : BKG-1002             Date/Time  : 2026-09-09 15:17:15
+-----------------------------------------------------------------
+ Movie        : Inception
+ Theatre      : PVR INOX Director's Cut
+ Screen       : Audi 1 (IMAX)        Show Time  : 11:00 AM
+ Customer     : Bob Dylan
+ Seats Booked : A1, A2 (Total: 2 seats)
+ Total Paid   : Rs. 1000.00
+-----------------------------------------------------------------
+       Please present this ticket at the cinema entry gate.      
+       Barcode: ||| ||||| |||| |||||| ||||||| |||| ||||||        
+=================================================================
+
+Payment Reference: UPI-REF-7235982
+Payment Mode: UPI (bob@upi)

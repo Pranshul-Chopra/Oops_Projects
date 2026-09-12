@@ -1,0 +1,20 @@
+
+=================================================================
+                  CINEMAX ENTERTAINMENT TICKET                   
+=================================================================
+ Ticket ID    : TKT-1007             Status     : [ACTIVE]
+ Booking Ref  : BKG-1007             Date/Time  : 2026-09-10 12:55:20
+-----------------------------------------------------------------
+ Movie        : The Dark Knight
+ Theatre      : PVR INOX Director's Cut
+ Screen       : Audi 1 (IMAX)        Show Time  : 06:15 PM
+ Customer     : Pranshul Chopra
+ Seats Booked : D2 (Total: 1 seats)
+ Total Paid   : Rs. 320.00
+-----------------------------------------------------------------
+       Please present this ticket at the cinema entry gate.      
+       Barcode: ||| ||||| |||| |||||| ||||||| |||| ||||||        
+=================================================================
+
+Payment Reference: NB-CRAZY-72541
+Payment Mode: Net Banking (crazy)

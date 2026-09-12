@@ -1,0 +1,20 @@
+
+=================================================================
+                  CINEMAX ENTERTAINMENT TICKET                   
+=================================================================
+ Ticket ID    : TKT-1003             Status     : [ACTIVE]
+ Booking Ref  : BKG-1003             Date/Time  : 2026-09-09 15:21:22
+-----------------------------------------------------------------
+ Movie        : The Dark Knight
+ Theatre      : PVR INOX Director's Cut
+ Screen       : Audi 1 (IMAX)        Show Time  : 06:15 PM
+ Customer     : Bob Dylan
+ Seats Booked : A1, A2 (Total: 2 seats)
+ Total Paid   : Rs. 1280.00
+-----------------------------------------------------------------
+       Please present this ticket at the cinema entry gate.      
+       Barcode: ||| ||||| |||| |||||| ||||||| |||| ||||||        
+=================================================================
+
+Payment Reference: UPI-REF-7482525
+Payment Mode: UPI (bob@upi)

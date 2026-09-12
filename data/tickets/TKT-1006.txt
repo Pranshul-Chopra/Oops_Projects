@@ -1,0 +1,20 @@
+
+=================================================================
+                  CINEMAX ENTERTAINMENT TICKET                   
+=================================================================
+ Ticket ID    : TKT-1006             Status     : [ACTIVE]
+ Booking Ref  : BKG-1006             Date/Time  : 2026-09-09 16:00:49
+-----------------------------------------------------------------
+ Movie        : Interstellar
+ Theatre      : PVR INOX Director's Cut
+ Screen       : Audi 2 (Atmos)       Show Time  : 02:30 PM
+ Customer     : Pranshul Chopra
+ Seats Booked : B1 (Total: 1 seats)
+ Total Paid   : Rs. 420.00
+-----------------------------------------------------------------
+       Please present this ticket at the cinema entry gate.      
+       Barcode: ||| ||||| |||| |||||| ||||||| |||| ||||||        
+=================================================================
+
+Payment Reference: UPI-REF-9849085
+Payment Mode: UPI (pranshul@oksbi)

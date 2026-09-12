@@ -1,0 +1,6 @@
+M101|Inception|Sci-Fi|148|English|8.8|U/A
+M102|Interstellar|Sci-Fi|169|English|8.7|U/A
+M103|The Dark Knight|Action|152|English|9.0|A
+M104|Dangal|Drama|161|Hindi|8.3|U/A
+M105|RRR|Action|187|Telugu|7.8|U/A
+M106|Spirited Away|Animation|125|Japanese|8.6|U
